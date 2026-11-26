@@ -1,0 +1,229 @@
+bmUnit,site,offshore,region,lead_party,first_gen,capacity_mw,commissioned,commissioned_source
+2__BLOND003,EDFE Aggregate E Mids 03 [AG],False,East Midlands,EDF Energy Customers Limited,2025-03-24,16.9869,2025-03-24,first_metered
+2__PEDGE003,2__PEDGE003 [CMSTW],False,North Scotland,Edgware Energy Limited,2022-04-14,48.822,2013-07-01,manual
+2__PEDGE004,2__PEDGE004 [RSHLW],False,North Scotland,Edgware Energy Limited,2022-04-14,23.9207,2013-03-01,manual
+2__PENEC001,Rothes (Cairn Uish) Wind Farm [ROTHW],False,North Scotland,Eneco Energy Trade,2025-07-12,49.628,2005-04-01,manual
+2__PENEC002,Pauls Hill Windfarm [PAUHW],False,North Scotland,Eneco Energy Trade,2025-07-12,63.4684,2005-11-01,ofgem_rego
+2__PSTAT001,Cairn Uish / Rothes Windfarm Extension [CAIRW],False,North Scotland,Statkraft Markets Gmbh,2019-02-01,40.816,2013-04-15,manual
+2__PSTAT002,Mid Hill Windfarm [MDHLW],False,North Scotland,Statkraft Markets Gmbh,2019-02-01,74.0942,2013-12-02,ofgem_rego
+C__PSMAR001,Achlachan [ACHLW],False,North Scotland,Smartestenergy Limited,2019-04-26,10.046,2019-04-08,ofgem_rego
+C__PSTAT011,Tom Nan Clach Wind Farm [TMNCW],False,North Scotland,Statkraft Markets Gmbh,2019-06-01,39.5069,2019-05-07,ofgem_rego
+E_ABRTW-1,Auchrobert Wind Farm [ABRTW],False,South Scotland,Npower Commercial Gas Limited,2019-02-01,35.608,2017-03-20,ofgem_rego
+E_AIRSW-1,Airies Windfarm [AIRSW],False,South Scotland,ENGIE Power Limited,2019-02-01,34.3654,2017-03-15,ofgem_rego
+E_ASHWW-1,Andershaw Wind Farm [ASHWW],False,South Scotland,Statkraft Markets Gmbh,2019-02-01,34.64,2017-02-28,ofgem_rego
+E_ASLVW-1,Assel Valley Wind Farm [ASLVW],False,South Scotland,Npower Commercial Gas Limited,2019-02-01,25.027,2016-09-01,ofgem_rego
+E_BABAW-1,Baillie Wind Farm [BABAW],False,North Scotland,Statkraft Markets Gmbh,2019-02-01,51.6913,2012-12-20,ofgem_rego
+E_BETHW-1,Beinn Tharsuinn [BETHW],False,North Scotland,SP Renewables (UK) Limited,2019-02-01,27.1368,2005-12-01,ofgem_rego
+E_BLARW-1,E_BLARW-1 [BLARW],False,North Scotland,Erova Energy Limited,2021-11-05,35.4001,2021-10-12,ofgem_rego
+E_BNWKW-1,Burn of Whilk Windfarm [BNWKW],False,North Scotland,Eneco Energy Trade,2019-02-01,21.9285,2015-06-02,ofgem_rego
+E_BRDUW-1,Braes of Doune [BRDUW],False,North Scotland,Erova Energy Limited,2019-02-01,70.6339,2006-09-01,ofgem_rego
+E_BRNLW-1,Brownieleys Windfarm [BRNLW],False,North Scotland,ENGIE Power Limited,2019-02-01,7.0185,2017-02-14,ofgem_rego
+E_BRYBW-1,Berry Burn Windfarm [BRYBW],False,North Scotland,Statkraft Markets Gmbh,2019-02-01,64.691,2013-11-11,ofgem_rego
+E_BTUIW-2,Beinn An Tuirc 2 Windfarm [BTUIW],False,North Scotland,SP Renewables (UK) Limited,2019-02-01,41.6792,2012-07-05,ofgem_rego
+E_BTUIW-3,Beinn An Tuirc 2 Windfarm [BTUIW],False,North Scotland,SP Renewables (UK) Limited,2021-04-17,49.3334,2021-04-17,first_metered
+E_BURBO,Burbo Bank Offshore Windfarm [BURBW],True,Merseyside North Wales,Orsted Burbo (UK) Limited,2019-02-01,87.875,2007-10-18,repd
+E_CLDRW-1,Clashindarroch Wind Farm [CLDRW],False,North Scotland,Vattenfall Energy Trading,2019-02-01,36.8374,2015-01-21,ofgem_rego
+E_CLFLW-1,Clachan Flats Windfarm [CLFLW],False,North Scotland,SP Renewables (UK) Limited,2019-02-01,11.8282,2008-12-01,ofgem_rego
+E_CMSTW-2,2__PEDGE003 [CMSTW],False,North Scotland,Edgware Energy Limited,2026-03-04,35.0629,2026-03-04,first_metered
+E_CNCLW-1,Coire Na Cloiche [CNCLW],False,North Scotland,Statkraft Markets Gmbh,2019-02-01,29.2514,2019-09-22,ofgem_rego
+E_CRGTW-1,Craig 2 [CRGTW],False,South Scotland,British Gas Trading Ltd,2019-02-01,4.71,2017-02-22,ofgem_rego
+E_DALSW-1,Dalswinton Wind Farm [DALSW],False,South Scotland,Mobius Renewables Gen. (GB),2019-02-01,28.7828,2007-10-01,ofgem_rego
+E_GDSTW-1,Gordonstown Windfarm [GDSTW],False,North Scotland,Mobius Renewables Gen. (GB),2019-02-01,12.0904,2013-03-06,ofgem_rego
+E_GLCHW-1,Glenchamber Wind Farm [GLCHW],False,South Scotland,ENGIE Power Limited,2019-02-01,27.3994,2016-06-28,ofgem_rego
+E_GLOFW-1,Glens of Foudland [GLOFW],False,North Scotland,Glens of Foudland Ltd,2019-02-01,24.9564,2005-04-01,ofgem_rego
+E_GRGRW-1,Greengairs East WF-1 [GRGRW],False,South Scotland,Evolve Energy Supply Limited,2023-04-28,35.4644,2023-05-16,ofgem_rego
+E_HBHDW-1,Harburnhead Wind Farm [HBHDW],False,South Scotland,LDV Harburnhead Ltd,2019-02-01,51.1369,2016-12-01,ofgem_rego
+E_HLGLW-1,Hill of Glaschyle Windfarm [HLGLW],False,North Scotland,ENGIE Power Limited,2019-02-01,27.6694,2017-03-09,ofgem_rego
+E_HLTWW-1,Hill of Towie Windfarm  [HLTWW],False,North Scotland,ScottishPower Energy Retail,2019-02-01,46.7827,2012-01-20,ofgem_rego
+E_HRHLW-1,Hare Hill Extension Wind Farm [HRHLW],False,South Scotland,SP Renewables (UK) Limited,2019-02-01,27.6004,2016-09-21,ofgem_rego
+E_HYWDW-1,Hywind Generator 1 [HYWDW],True,North Scotland,HYWINDSC,2019-02-01,29.2253,2017-10-27,repd
+E_KHLLW-1,Kirk Hill WF [KHLLW],False,South Scotland,Unify Energy Limited,2024-04-29,18.79,2024-05-22,ofgem_rego
+E_KINCW-1,Kincardine [KINCW],True,North Scotland,Statkraft Markets Gmbh,2021-04-16,45.895,2021-10-19,repd
+E_MINSW-1,Minsca Wind Farm [MINSW],False,South Scotland,Mobius Renewables Gen. (GB),2019-02-01,36.0564,2007-10-01,ofgem_rego
+E_MOYEW-1,Moy Windfarm [MOYEW],False,North Scotland,Eneco Energy Trade,2019-02-01,57.5422,2016-03-06,ofgem_rego
+E_PIBUW-1,Pines Burn Wind Farm [PIBUW],False,South Scotland,Npower Commercial Gas Limited,2024-05-13,32.702,2024-04-03,ofgem_rego
+E_STRHW-1,Strathrory Wind Farm [STRHW],False,North Scotland,ENGIE Power Limited,2026-05-29,36.247,2026-05-29,first_metered
+E_SWBKW-1,Solwaybank WF [SWBKW],False,South Scotland,Vattenfall Energy Trading,2020-10-07,29.8139,2020-12-18,ofgem_rego
+E_TLYMW-1,Tullymurdoch [TLYMW],False,North Scotland,EDF Energy Customers Limited,2019-02-01,14.1155,2018-06-15,ofgem_rego
+E_TULWW-1,Tullo [TULWW],False,North Scotland,Eneco Energy Trade,2019-02-01,16.615,2010-07-07,ofgem_rego
+E_TULWW-2,Tullo [TULWW],False,North Scotland,Eneco Energy Trade,2019-02-01,24.3674,2010-07-07,ofgem_rego
+T_ABRBO-1,Aberdeen Bay [ABRBO],True,Offshore,Aberdeen Offshore Wind Farm,2019-02-01,95.64,2018-09-07,repd
+T_ACHRW-1,AChruach Wind Farm [ACHRW],False,,Mobius Renewables Gen. (GB2,2019-02-01,40.8954,2016-01-20,ofgem_rego
+T_AFTOW-1,Afton [AFTOW],False,Scotland,Afton Wind Farm Limited,2019-02-01,47.4569,2018-02-22,ofgem_rego
+T_AKGLW-2,Aikengall 2 Wind Farm Generation [AKGLW],False,Scotland,Aikengall 2 CWCL,2019-02-01,62.2843,2017-10-25,ofgem_rego
+T_AKGLW-3,Aikengall 2 Wind Farm Generation [AKGLW],False,Scotland,AIK2A Sustainable Energy Ltd,2021-08-13,79.8389,2017-10-25,ofgem_rego
+T_ANSUW-1,An Suidhe Windfarm [ANSUW],False,Scotland,Statkraft Markets Gmbh,2019-02-01,18.9718,2010-08-04,ofgem_rego
+T_ARCHW-1,Arecleoch Windfarm [ARCHW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,91.5144,2010-11-19,ofgem_rego
+T_BDCHW-1,Bad a Cheo [BDCHW],False,,RWE Generation UK plc,2019-02-01,26.459,2018-11-29,ofgem_rego
+T_BEATO-1,Beatrice [BEATO],True,Offshore,Beatrice Offshore Windfarm Ltd,2019-02-01,118.6895,2019-08-05,repd
+T_BEATO-2,Beatrice [BEATO],True,Offshore,Beatrice Offshore Windfarm Ltd,2019-02-01,124.0989,2019-08-05,repd
+T_BEATO-3,Beatrice [BEATO],True,Offshore,Beatrice Offshore Windfarm Ltd,2019-02-01,165.2525,2019-08-05,repd
+T_BEATO-4,Beatrice [BEATO],True,Offshore,Beatrice Offshore Windfarm Ltd,2019-02-01,165.3524,2019-08-05,repd
+T_BEINW-1,Beinneun Wind Farm [BEINW],False,Scotland,Beinneun Wind Farm Ltd,2019-02-01,105.9409,2017-02-09,ofgem_rego
+T_BENBW-1,Benbrack WF [BENBW],False,,Benbrack Wind Farm Limited,2025-09-25,66.1249,2025-10-04,ofgem_rego
+T_BHLAW-1,Bhlaraidh Windfarm 1 [BHLAW],False,Scotland,SSE Generation Ltd,2019-02-01,107.8365,2017-02-17,ofgem_rego
+T_BLKWW-1,Blackcraig Windfarm [BLKWW],False,Scotland,Blackcraig Wind Farm Limited,2019-02-01,53.0335,2018-03-03,ofgem_rego
+T_BLLA-1,Black Law Wind Farm [BLLA],False,Scotland,SP Renewables (UK) Limited,2019-02-01,114.4196,2005-03-01,ofgem_rego
+T_BLLA-2,Black Law Wind Farm [BLLA],False,Scotland,SP Renewables (UK) Limited,2019-02-01,57.5569,2005-03-01,ofgem_rego
+T_BOWLW-1,Barrow Offshore Windfarm [BOWLW],True,,Barrow Offshore Wind Limited,2019-02-01,85.7321,2006-04-01,repd
+T_BRBEO-1,Burbo Bank Offshore Windfarm [BRBEO],True,Offshore,Burbo Extension Limited,2019-02-01,257.3648,2007-10-18,repd
+T_BROCW-1,Broken Cross WF [BROCW],False,,Smartestenergy Limited,2023-12-19,39.2346,2024-05-17,ofgem_rego
+T_CGTHW-1,Corriegarth Wind Farm [CGTHW],False,,Corriegarth Wind Energy LTD,2019-02-01,65.8968,2016-09-30,ofgem_rego
+T_CLDCW-1,"Clyde Central Windfarm, Clyde North Windfarm, Clyde South Windfarm [CLDCW]",False,Scotland,Clyde Windfarm (Scotland) Ltd,2019-02-01,184.2048,2011-07-01,ofgem_rego
+T_CLDNW-1,"Clyde Central Windfarm, Clyde North Windfarm, Clyde South Windfarm [CLDNW]",False,Scotland,Clyde Windfarm (Scotland) Ltd,2019-02-01,183.3091,2011-07-01,ofgem_rego
+T_CLDSW-1,"Clyde Central Windfarm, Clyde North Windfarm, Clyde South Windfarm [CLDSW]",False,Scotland,Clyde Windfarm (Scotland) Ltd,2019-02-01,126.8544,2011-07-01,ofgem_rego
+T_COUWW-1,Cour Wind Farm [COUWW],False,Scotland,Cour Wind farm (Scotland) Ltd,2019-02-01,20.2835,2016-12-01,repd
+T_CRDEW-1,Crossdykes [CRDEW],False,,EDF Energy Customers Limited,2020-12-14,23.084,2020-10-16,ofgem_rego
+T_CRDEW-2,Crossdykes [CRDEW],False,,EDF Energy Customers Limited,2020-12-13,23.1,2020-10-16,ofgem_rego
+T_CREAW-1,Creag Riabhach Wind Farm [CREAW],False,Scotland,Creag Riabhach Wind Farm Ltd,2022-11-25,85.7527,2022-11-28,ofgem_rego
+T_CRGHW-1,Carraig Gheal Wind Farm [CRGHW],False,,Statkraft Markets Gmbh,2019-02-01,45.3995,2013-02-01,ofgem_rego
+T_CRMLW-1,Corriemoillie Wind Farm [CRMLW],False,,EDF Energy Customers Limited,2019-02-01,47.5164,2016-11-10,ofgem_rego
+T_CRYRW-2,Crystal Rig Wind Farm [CRYRW],False,Scotland,Eneco Energy Trade,2019-02-01,135.8519,2009-12-16,ofgem_rego
+T_CRYRW-3,Crystal Rig Wind Farm [CRYRW],False,Scotland,Eneco Energy Trade,2019-02-01,13.6235,2009-12-16,ofgem_rego
+T_CRYRW-4,Crystal Rig Wind Farm [CRYRW],False,,Erova Energy Limited,2025-12-19,47.4549,2009-12-16,ofgem_rego
+T_CUMHW-1,Cumberhead wind energy limited [CUMHW],False,,Uniper UK Limited,2023-02-01,50.0186,2023-02-07,ofgem_rego
+T_CUMHW-2,Cumberhead wind energy limited [CUMHW],False,,CUMBERHEAD WEST WIND FARM LTD,2026-02-06,94.1556,2023-02-07,ofgem_rego
+T_DALQW-1,Dalquhandy Wind Farm [DALQW],False,Scotland,Statkraft Markets Gmbh,2022-09-29,41.5098,2021-08-01,ofgem_rego
+T_DBAWO-1,Dogger Bank A Offshore WF 1 [DBAWO],True,,Doggerbank OWF Project 1,2023-10-08,92.66,2023-10-08,first_metered
+T_DBAWO-2,Dogger Bank A Offshore WF 1 [DBAWO],True,,Doggerbank OWF Project 1,2024-06-26,131.0648,2024-06-26,first_metered
+T_DBAWO-3,Dogger Bank A Offshore WF 1 [DBAWO],True,,Doggerbank OWF Project 1,2025-03-24,219.4818,2025-03-24,first_metered
+T_DBAWO-4,Dogger Bank A Offshore WF 1 [DBAWO],True,,Doggerbank OWF Project 1,2025-11-23,103.1,2025-11-23,first_metered
+T_DBAWO-5,Dogger Bank A Offshore WF 1 [DBAWO],True,,Doggerbank OWF Project 1,2025-07-23,105.41,2025-07-23,first_metered
+T_DBBWO-1,Dogger Bank B Offshore WF 1 [DBBWO],True,,Doggerbank OWF Project 2,2026-03-11,288.34,2026-03-11,first_metered
+T_DBBWO-3,Dogger Bank B Offshore WF 1 [DBBWO],True,,Doggerbank OWF Project 2,2026-06-23,236.2315,2026-06-23,first_metered
+T_DBBWO-5,Dogger Bank B Offshore WF 1 [DBBWO],True,,Doggerbank OWF Project 2,2026-09-28,12.9942,2026-09-28,first_metered
+T_DDGNO-1,Dudgeon Offshore Wind Farm Generator [DDGNO],True,Offshore,Dudgeon Offshore Wind Ltd,2019-02-01,106.0689,2017-10-15,repd
+T_DDGNO-2,Dudgeon Offshore Wind Farm Generator [DDGNO],True,Offshore,Dudgeon Offshore Wind Ltd,2019-02-01,88.47,2017-10-15,repd
+T_DDGNO-3,Dudgeon Offshore Wind Farm Generator [DDGNO],True,Offshore,Dudgeon Offshore Wind Ltd,2019-02-01,100.215,2017-10-15,repd
+T_DDGNO-4,Dudgeon Offshore Wind Farm Generator [DDGNO],True,Offshore,Dudgeon Offshore Wind Ltd,2019-02-01,100.114,2017-10-15,repd
+T_DNLWW-1,Dun Law Extension Windfarm [DNLWW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,28.2601,2009-06-25,ofgem_rego
+T_DOREW-1,Dorenell [DOREW],False,Scotland,Dorenell Windfarm Limited,2019-02-01,93.9653,2019-06-20,ofgem_rego
+T_DOREW-2,Dorenell [DOREW],False,Scotland,Dorenell Windfarm Limited,2019-02-01,79.1293,2019-06-20,ofgem_rego
+T_DOUGW-1,Douglas West Wind Farm [DOUGW],False,Scotland,Erova Energy Limited,2021-07-07,45.057,2021-08-01,ofgem_rego
+T_DRSLW-1,Dersalloch Windfarm [DRSLW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,67.95,2016-08-18,ofgem_rego
+T_DUNGW-1,Dunmglass Wind Farm [DUNGW],False,,Dunmaglass Wind Farm Limited,2019-02-01,91.0958,2016-09-13,ofgem_rego
+T_DWEXW-1,Douglas West Extension [DWEXW],False,,Douglas West Extension Ltd,2025-12-18,65.376,2025-12-16,ofgem_rego
+T_EAAO-1,East Anglia [EAAO],True,Offshore,East Anglia One Limited,2019-09-17,340.6194,2020-07-28,repd
+T_EAAO-2,East Anglia [EAAO],True,Offshore,East Anglia One Limited,2020-03-13,341.106,2020-07-28,repd
+T_EDINW-1,Edinbane Windfarm [EDINW],False,Scotland,Vattenfall Wind Power Ltd,2019-02-01,40.2278,2009-11-30,ofgem_rego
+T_ENHLW-1,Enoch Hill Wind Farm [ENHLW],False,,RWE Generation UK plc,2026-04-16,63.7362,2026-04-16,repd
+T_EWHLW-1,Ewe Hill II Wind Farm [EWHLW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,36.2319,2017-01-15,ofgem_rego
+T_FALGW-1,Fallago Rig Wind Farm [FALGW],False,Scotland,Fallago Rig Wind Farm Limited,2019-02-01,143.65,2013-01-24,ofgem_rego
+T_FARR-1,Farr Wind Farm [FAARW],False,,Smartestenergy Limited,2019-02-01,45.6292,2005-10-01,ofgem_rego
+T_FARR-2,Farr Wind Farm [FAARW],False,,Smartestenergy Limited,2019-02-01,45.4864,2005-10-01,ofgem_rego
+T_FSDLW-1,Freasdail Wind Farm [FSDLW],False,,Freasdail Energy Limited,2019-02-01,22.1285,2017-02-08,ofgem_rego
+T_GANW-11,Galloper Offshore Windfarm 1 [GAOFO],True,Offshore,Galloper Offshore WindFarm Ltd,2019-02-01,85.816,2018-03-30,repd
+T_GANW-13,Galloper Offshore Windfarm 1 [GAOFO],True,Offshore,Galloper Offshore WindFarm Ltd,2019-02-01,85.72,2018-03-30,repd
+T_GANW-22,Galloper Offshore Windfarm 1 [GAOFO],True,Offshore,Galloper Offshore WindFarm Ltd,2019-02-01,86.03,2018-03-30,repd
+T_GANW-24,Galloper Offshore Windfarm 1 [GAOFO],True,Offshore,Galloper Offshore WindFarm Ltd,2019-02-01,86.58,2018-03-30,repd
+T_GLNKW-1,GLEN KYLLACHY WINDFARM [GLNKW],False,,EDF Energy Customers Limited,2021-07-05,48.441,2021-06-22,ofgem_rego
+T_GLWSW-1,Galawhistle Wind Farm [GLWSW],False,,GALAWHISTLE WIND FARM,2019-02-01,55.175,2016-12-20,ofgem_rego
+T_GNAPW-1,Glen App Wind Farm [GNAPW],False,,SP Renewables (UK) Limited,2019-02-01,21.1783,2017-01-06,ofgem_rego
+T_GNFSW-1,Gunfleet Sands Windfarm [GNFSW],True,,Gunfleet Sands Limited,2019-02-01,99.84,2009-07-24,repd
+T_GNFSW-2,Gunfleet Sands Windfarm [GNFSW],True,,Gunfleet Sands II Limited,2019-02-01,64.137,2009-07-24,repd
+T_GORDW-1,Gordonbush Wind Farm [GORDW],False,,SSE Generation Ltd,2019-02-01,70.2024,2011-11-14,ofgem_rego
+T_GORDW-2,Gordonbush Wind Farm [GORDW],False,,SSE Generation Ltd,2021-04-05,37.9715,2021-04-05,first_metered
+T_GRGBW-1,Greater Gabbard Offshore Windfarm [GRGBW],True,Offshore,Greater Gabbard Offshore Winds,2019-02-06,160.2596,2012-09-07,repd
+T_GRGBW-2,Greater Gabbard Offshore Windfarm [GRGBW],True,Offshore,Greater Gabbard Offshore Winds,2019-02-01,166.7105,2012-09-07,repd
+T_GRGBW-3,Greater Gabbard Offshore Windfarm [GRGBW],True,Offshore,Greater Gabbard Offshore Winds,2019-02-01,161.0394,2012-09-07,repd
+T_GRIFW-1,Griffin Wind Farm [GRIFW],False,Scotland,Griffin Wind Farm Ltd,2019-02-01,87.3998,2011-07-05,ofgem_rego
+T_GRIFW-2,Griffin Wind Farm [GRIFW],False,Scotland,Griffin Wind Farm Ltd,2019-02-01,90.0016,2011-07-05,ofgem_rego
+T_GYMR-15,Gwynt y Mor Offshore Wind Farm [GYMRO],True,Offshore,Gwynt y Mor Offshore Wind Farm,2019-02-01,142.04,2015-06-18,repd
+T_GYMR-17,Gwynt y Mor Offshore Wind Farm [GYMRO],True,Offshore,Gwynt y Mor Offshore Wind Farm,2019-02-01,141.88,2015-06-18,repd
+T_GYMR-26,Gwynt y Mor Offshore Wind Farm [GYMRO],True,Offshore,Gwynt y Mor Offshore Wind Farm,2019-02-01,141.89,2015-06-18,repd
+T_GYMR-28,Gwynt y Mor Offshore Wind Farm [GYMRO],True,Offshore,Gwynt y Mor Offshore Wind Farm,2019-02-01,142.07,2015-06-18,repd
+T_HADHW-1,Hadyard Hill Wind Farm [HADHW],False,Scotland,SSE Renewables Wind Farms,2019-02-01,99.0726,2005-11-01,ofgem_rego
+T_HAGHW-2,Hagshaw Repower 2 [HAGHW],False,,HAGSHAW HILL REPOWERING LTD,2025-09-24,50.5294,2025-09-24,first_metered
+T_HAHAW-1,Hagshaw Repower 1 [HAHAW],False,,HAGSHAW HILL REPOWERING LTD,2025-05-02,28.448,2025-05-02,first_metered
+T_HALSW-1,Halsary [HALSW],False,,SP Renewables (UK) Limited,2020-12-10,28.5029,2020-12-10,ofgem_rego
+T_HMGTO-1,Humber Offshore Wind Farm [HMGTO],True,Offshore,RWE Renewables UK Humber Wind,2019-02-01,106.934,2015-05-30,repd
+T_HMGTO-2,Humber Offshore Wind Farm [HMGTO],True,Offshore,RWE Renewables UK Humber Wind,2019-02-01,109.8508,2015-05-30,repd
+T_HOWAO-1,Hornsea [HOWAO],True,Offshore,Hornsea 1 Limited,2019-08-04,398.7707,2019-12-01,repd
+T_HOWAO-2,Hornsea [HOWAO],True,Offshore,Hornsea 1 Limited,2019-02-23,398.726,2019-12-01,repd
+T_HOWAO-3,Hornsea [HOWAO],True,Offshore,Hornsea 1 Limited,2019-05-23,396.2683,2019-12-01,repd
+T_HOWBO-1,HORNSEA_WF_2A [HOWBO],True,,Breesea Limited,2022-01-19,437.4887,2019-12-01,repd
+T_HOWBO-2,HORNSEA_WF_2A [HOWBO],True,,Sonningmay Wind Limited,2022-06-11,438.72,2019-12-01,repd
+T_HOWBO-3,HORNSEA_WF_2A [HOWBO],True,,Soundmark Wind Limited,2022-01-04,438.8487,2019-12-01,repd
+T_HRSTW-1,Harestanes Windfarm [HRSTW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,123.7862,2013-09-20,ofgem_rego
+T_KENNW-1,Kennoxhead Wind Farm [KENNW],False,Scotland,Kennoxhead Wind Farm Limited,2022-06-13,59.8048,2022-07-01,ofgem_rego
+T_KILBW-1,Kilbraur Windfarm [KILBW],False,,Kilbraur Wind Energy Ltd,2019-02-01,67.973,2008-06-14,ofgem_rego
+T_KLGLW-1,Kilgallioch Wind Farm [KLGLW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,227.8934,2016-12-15,ofgem_rego
+T_KLGLW-2,Kilgallioch Wind Farm [KLGLW],False,,SP Renewables (UK) Limited,2025-12-19,44.3957,2016-12-15,ofgem_rego
+T_KPMRW-1,Kype Muir [KPMRW],False,Scotland,KYPE MUIR WIND FARM LIMITED,2019-02-02,87.6023,2018-10-12,ofgem_rego
+T_KTHLW-1,Keith Hill Windfarm [KTHLW],False,,Statkraft Markets Gmbh,2019-02-01,4.4589,2017-12-06,ofgem_rego
+T_KYPEW-1,KYPE MUIR EXT WIND FARM [KYPEW],False,,Kype Extension Wind Farm Ltd,2022-12-20,67.0309,2022-12-20,first_metered
+T_LARYW-1,London Array Windfarm [LARYO],True,Offshore,London Array Limited,2019-02-01,158.3244,2013-04-06,repd
+T_LARYW-2,London Array Windfarm [LARYO],True,Offshore,London Array Limited,2019-03-05,159.5096,2013-04-06,repd
+T_LARYW-3,London Array Windfarm [LARYO],True,Offshore,London Array Limited,2019-02-01,162.8,2013-04-06,repd
+T_LARYW-4,London Array Windfarm [LARYO],True,Offshore,London Array Limited,2019-02-01,162.67,2013-04-06,repd
+T_LCLTW-1,Lochluichart Windfarm [LCLTW],False,Scotland,Eneco Energy Trade,2019-02-01,66.4085,2013-12-18,ofgem_rego
+T_LIMKW-1,Limekiln Wind Farm [LIMKW],False,,Limekiln Extension Ltd,2025-02-19,99.6703,2025-03-10,ofgem_rego
+T_LNCSW-1,Lincs Offshore Wind Farm [LNCSO],True,Offshore,Lincs Wind Farm Ltd,2019-02-01,128.045,2013-07-24,repd
+T_LNCSW-2,Lincs Offshore Wind Farm [LNCSO],True,Offshore,Lincs Wind Farm Ltd,2019-02-01,137.0544,2013-07-24,repd
+T_MIDMW-1,Middle Muir [MIDMW],False,,MIDDLE MUIR WIND FARM LIMITED,2019-02-03,50.4574,2018-09-05,ofgem_rego
+T_MILWW-1,Millennium Wind Farm [MILWW],False,,Millennium Wind Energy Ltd,2019-02-01,63.923,2007-10-01,ofgem_rego
+T_MKHLW-1,Mark Hill Windfarm [MKHLW],False,,SP Renewables (UK) Limited,2019-02-01,52.3963,2011-03-16,ofgem_rego
+T_MOWEO-1,Moray East [MOWEO],True,,Moray Offshore Windfarm East L,2021-09-04,298.2329,2022-04-01,repd
+T_MOWEO-2,Moray East [MOWEO],True,,Moray Offshore Windfarm East L,2021-06-11,298.2738,2022-04-01,repd
+T_MOWEO-3,Moray East [MOWEO],True,,Moray Offshore Windfarm East L,2021-07-14,297.9838,2022-04-01,repd
+T_MOWWO-1,Moray West OWF1 [MOWWO],True,,Moray Offshore Wind West Ltd,2024-07-02,214.9518,2025-04-01,repd
+T_MOWWO-2,Moray West OWF1 [MOWWO],True,,Moray Offshore Wind West Ltd,2024-08-09,211.8227,2025-04-01,repd
+T_MOWWO-3,Moray West OWF1 [MOWWO],True,,Moray Offshore Wind West Ltd,2024-10-21,140.124,2025-04-01,repd
+T_MOWWO-4,Moray West OWF1 [MOWWO],True,,Moray Offshore Wind West Ltd,2024-10-03,268.4235,2025-04-01,repd
+T_MYGPW-1,Minnygap Wind Farm [MYGPW],False,,Minnygap Energy Limited,2019-02-01,25.059,2017-03-24,ofgem_rego
+T_NNGAO-1,Neart Na Gaiothe WF 1 [NNGAO],True,,Neart Na Gaoithe Offshore Wind,2024-10-05,223.551,2025-07-01,repd
+T_NNGAO-2,Neart Na Gaiothe WF 1 [NNGAO],True,,Neart Na Gaoithe Offshore Wind,2024-11-07,216.123,2025-07-01,repd
+T_NOKYW-1,North Kyle Wind Farm-1 [NOKYW],False,,North Kyle Wind farm Ltd,2025-04-03,102.7416,2025-04-04,ofgem_rego
+T_NOKYW-2,North Kyle Wind Farm-1 [NOKYW],False,,North Kyle Wind farm Ltd,2025-04-03,99.1789,2025-04-04,ofgem_rego
+T_OMNDW-1,Ormonde Windfarm [OMNDO],True,Offshore,Ormonde Energy Ltd,2019-02-01,137.4548,2012-02-22,repd
+T_PGBIW-1,Pogbie [PGBIW],False,,EDF Energy Customers Limited,2019-02-02,9.5949,2018-09-23,ofgem_rego
+T_PLOEW-1,PENCLOE WIND 1 [PLOEW],False,,PENCLOE WIND ENERGY LIMITED,2026-07-18,78.5991,2026-07-18,first_metered
+T_PNYCW-1,Pen y Cymoedd Wind Farm [PNYCW],False,Wales,Pen y Cymoedd Wind Farm LTD,2019-02-01,218.3219,2016-10-17,ofgem_rego
+T_RCBKO-1,Race Bank Offshore Wind Farm [RCBKO],True,Offshore,Race Bank Wind Farm Ltd,2019-02-01,278.9823,2017-06-08,repd
+T_RCBKO-2,Race Bank Offshore Wind Farm [RCBKO],True,Offshore,Race Bank Wind Farm Ltd,2019-02-01,285.4265,2017-06-08,repd
+T_RMPNO-1,Rampion Offshore Windfarm [RMPNO],True,Offshore,Rampion Offshore Windfarm Ltd,2019-02-01,197.7913,2017-11-26,repd
+T_RMPNO-2,Rampion Offshore Windfarm [RMPNO],True,Offshore,Rampion Offshore Windfarm Ltd,2019-02-01,198.076,2017-11-26,repd
+T_RREW-1,Robin Rigg [RREW],True,,RWE Renewables UK Robin Rigg,2019-02-01,83.3814,2010-04-28,repd
+T_RRWW-1,Robin Rigg [RRWW],True,,RWE Renewables UK Robin Rigg,2019-02-01,89.6818,2009-07-18,repd
+T_SAKNW-1,Sandy Knowe Wind Farm [SAKNW],False,Scotland,Sandy Knowe Wind Farm Ltd,2022-10-19,85.0788,2022-11-14,ofgem_rego
+T_SANQW-1,Sanquhar Community Wind Farm Generation [SANQW],False,Scotland,SANQUHAR CWCL,2019-02-01,30.102,2018-01-30,ofgem_rego
+T_SGRWO-1,Seagreen Offshore Wind Farm [SGRWO],True,,Seagreen Wind Energy Limited,2023-03-06,287.1929,2023-10-16,repd
+T_SGRWO-2,Seagreen Offshore Wind Farm [SGRWO],True,,Seagreen Wind Energy Limited,2023-03-21,78.0394,2023-10-16,repd
+T_SGRWO-3,Seagreen Offshore Wind Farm [SGRWO],True,Offshore,Seagreen Wind Energy Limited,2022-10-15,157.7995,2023-10-16,repd
+T_SGRWO-4,Seagreen Offshore Wind Farm [SGRWO],True,Offshore,Seagreen Wind Energy Limited,2023-02-20,136.5111,2023-10-16,repd
+T_SGRWO-5,Seagreen Offshore Wind Farm [SGRWO],True,Offshore,Seagreen Wind Energy Limited,2022-11-29,79.233,2023-10-16,repd
+T_SGRWO-6,Seagreen Offshore Wind Farm [SGRWO],True,Offshore,Seagreen Wind Energy Limited,2022-08-23,352.6864,2023-10-16,repd
+T_SHRSW-1,Sheringham Shoals Windfarm  [SHRSO],True,Offshore,Scira Offshore Energy Limited,2019-02-01,154.7688,2012-10-29,repd
+T_SHRSW-2,Sheringham Shoals Windfarm  [SHRSO],True,Offshore,Scira Offshore Energy Limited,2019-02-01,155.9827,2012-10-29,repd
+T_SOFOW-11,Sofia Offshore Wind BMU 1 [SOFWO],True,,Sofia Offshore Wind Farm Ltd,2026-08-11,165.5997,2026-08-11,first_metered
+T_SOFOW-12,Sofia Offshore Wind BMU 1 [SOFWO],True,,Sofia Offshore Wind Farm Ltd,2026-09-04,187.2464,2026-09-04,first_metered
+T_SOFOW-21,Sofia Offshore Wind BMU 1 [SOFWO],True,,Sofia Offshore Wind Farm Ltd,2026-09-04,184.8973,2026-09-04,first_metered
+T_SOFOW-22,Sofia Offshore Wind BMU 1 [SOFWO],True,,Sofia Offshore Wind Farm Ltd,2026-09-06,177.2417,2026-09-06,first_metered
+T_SOKYW-1,South Kyle Wind Farm [SOKYW],False,Scotland,South Kyle Wind Farm Limited,2022-09-21,223.4792,2023-06-26,ofgem_rego
+T_STLGW-1,Stronelairg Windfarm [STLGW],False,Scotland,Stronelairg Windfarm Limited,2019-02-01,71.6242,2018-03-24,ofgem_rego
+T_STLGW-2,Stronelairg Windfarm [STLGW],False,Scotland,Stronelairg Windfarm Limited,2019-02-01,82.3217,2018-03-24,ofgem_rego
+T_STLGW-3,Stronelairg Windfarm [STLGW],False,Scotland,Stronelairg Windfarm Limited,2019-02-01,72.0519,2018-03-24,ofgem_rego
+T_STRNW-1,Strathy North Wind Farm 1 [STRNW],False,,Strathy Wind Farm Limited,2019-02-01,66.7864,2015-06-26,ofgem_rego
+T_TDBNW-1,Toddleburn Wind Farm [TDBNW],False,,SSE Generation Ltd,2019-02-01,27.4284,2010-02-12,ofgem_rego
+T_THNTO-1,Thanet Offshore Windfarm [THNTO],True,Offshore,Thanet Offshore Wind Limited,2019-02-01,149.021,2010-09-16,repd
+T_THNTO-2,Thanet Offshore Windfarm [THNTO],True,Offshore,Thanet Offshore Wind Limited,2019-02-01,148.989,2010-09-16,repd
+T_TKNEW-1,Triton Knoll [TKNEW],True,Offshore,Triton Knoll Offshore Wind,2021-03-20,409.5829,2022-01-13,repd
+T_TKNWW-1,Triton Knoll [TKNWW],True,Offshore,Triton Knoll Offshore Wind,2021-03-11,411.137,2022-01-13,repd
+T_TRLGW-1,Tralorg [TRLGW],False,,Smartestenergy Limited,2020-08-22,18.714,2020-08-28,ofgem_rego
+T_TWSHW-1,Twenty Shillings [TWSHW],False,,Twentyshilling Limited,2021-09-24,36.962,2021-12-07,ofgem_rego
+T_VKNGW-1,Viking Energy Windfarm BMU-1 [VKNGW],False,,Viking Energy Wind Farm LLP,2024-06-02,107.9269,2023-10-18,ofgem_rego
+T_VKNGW-2,Viking Energy Windfarm BMU-1 [VKNGW],False,,Viking Energy Wind Farm LLP,2024-06-02,109.715,2023-10-18,ofgem_rego
+T_VKNGW-3,Viking Energy Windfarm BMU-1 [VKNGW],False,,Viking Energy Wind Farm LLP,2024-05-31,104.919,2023-10-18,ofgem_rego
+T_VKNGW-4,Viking Energy Windfarm BMU-1 [VKNGW],False,,Viking Energy Wind Farm LLP,2024-06-01,109.207,2023-10-18,ofgem_rego
+T_WDNSO-1,West of Duddon Sands [WDNSO],True,Offshore,Morecambe Wind Limited,2019-02-01,193.0423,2014-10-30,repd
+T_WDNSO-2,West of Duddon Sands [WDNSO],True,Offshore,Morecambe Wind Limited,2019-02-01,192.7423,2014-10-30,repd
+T_WDRGW-1,Windy Rig [WDRGW],False,,Windy Rig Wind Farm Limited,2021-07-16,42.054,2021-09-22,ofgem_rego
+T_WHIHW-1,Whiteside Hill [WHIHW],False,,Whiteside Hill,2019-02-01,26.668,2018-03-31,ofgem_rego
+T_WHILW-1,Whitelee Wind Farm [WHILW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,301.6947,2007-12-14,ofgem_rego
+T_WHILW-2,Whitelee Wind Farm [WHILW],False,Scotland,SP Renewables (UK) Limited,2019-02-01,187.7495,2007-12-14,ofgem_rego
+T_WISTW-2,Brockloch Rig 2 Windfarm [WISTW],False,Scotland,BROCKLOCH RIG WINDFARM LTD,2019-02-01,60.5079,2017-07-03,ofgem_rego
+T_WLNYO-2,Walney Offshore Windfarm [WLNYO],True,Offshore,Walney Offshore Windfarms Ltd,2019-02-01,180.5325,2011-05-30,repd
+T_WLNYO-3,Walney Offshore Windfarm [WLNYO],True,Offshore,Walney Extension Ltd,2019-02-01,328.785,2011-05-30,repd
+T_WLNYO-4,Walney Offshore Windfarm [WLNYO],True,Offshore,Walney Extension Ltd,2019-02-01,329.273,2011-05-30,repd
+T_WLNYW-1,Walney Offshore Windfarm [WLNYW],True,Offshore,Walney Offshore Windfarms Ltd,2019-02-01,180.67,2011-05-30,repd
+T_WTMSO-1,Westermost Rough Windfarm [WTMSO],True,Offshore,Westermost Rough Limited,2019-02-01,206.0068,2015-05-26,repd

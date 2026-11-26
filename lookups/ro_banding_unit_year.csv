@@ -1,0 +1,1388 @@
+bmUnit,period,band,coverage,rocs_per_metered_mwh,ro_stations
+2__PENEC002,2016,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2017,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2018,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2019,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2020,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2021,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2022,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2023,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2024,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2025,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PENEC002,2026,1.0,1.035,1.0,"Pauls Hill Wind Farm - A,C,E"
+2__PSTAT002,2015,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2016,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2017,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2018,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2019,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2020,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2021,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2022,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2023,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2024,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2025,0.9,1.0115,0.9,Mid Hill Wind Farm
+2__PSTAT002,2026,0.9,1.0115,0.9,Mid Hill Wind Farm
+E_ABRTW-1,2016,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2017,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2018,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2019,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2020,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2021,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2022,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2023,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2024,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2025,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_ABRTW-1,2026,0.9,1.0125,0.9,Auchrobert Wind Farm
+E_AIRSW-1,2016,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2017,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2018,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2019,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2020,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2021,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2022,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2023,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2024,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2025,0.9,1.0179,0.9,Airies Wind Farm
+E_AIRSW-1,2026,0.9,1.0179,0.9,Airies Wind Farm
+E_ASHWW-1,2016,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2017,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2018,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2019,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2020,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2021,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2022,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2023,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2024,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2025,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASHWW-1,2026,0.9,1.0117,0.9,Andershaw Wind farm
+E_ASLVW-1,2016,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2017,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2018,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2019,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2020,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2021,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2022,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2023,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2024,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2025,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_ASLVW-1,2026,0.9,1.0102,0.9,Assel Valley Wind Farm – GP
+E_BABAW-1,2015,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2016,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2017,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2018,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2019,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2020,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2021,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2022,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2023,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2024,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2025,1.0,0.988,1.0,Baillie Wind farm
+E_BABAW-1,2026,1.0,0.988,1.0,Baillie Wind farm
+E_BETHW-1,2016,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2017,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2018,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2019,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2020,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2021,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2022,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2023,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2024,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2025,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BETHW-1,2026,1.0,1.019,1.0,"Beinn Tharsuin Wind Farm - A,E"
+E_BNWKW-1,2015,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2016,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2017,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2018,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2019,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2020,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2021,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2022,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2023,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2024,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2025,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BNWKW-1,2026,0.9,1.0373,0.9,Burn of Whilk Wind Farm
+E_BRDUW-1,2016,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2017,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2018,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2019,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2020,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2021,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2022,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2023,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2024,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2025,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRDUW-1,2026,1.0,1.0054,1.0,Braes of Doune Windfarm (Scotland) Ltd  - A
+E_BRNLW-1,2017,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2018,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2019,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2020,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2021,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2022,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2023,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2024,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2025,0.9,0.9896,0.9,Brownieleys
+E_BRNLW-1,2026,0.9,0.9896,0.9,Brownieleys
+E_BRYBW-1,2015,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2016,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2017,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2018,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2019,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2020,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2021,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2022,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2023,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2024,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2025,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BRYBW-1,2026,0.9,1.0024,0.9,Berry Burn Wind Farm
+E_BTUIW-2,2016,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2017,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2018,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2019,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2020,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2021,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2022,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2023,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2024,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2025,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BTUIW-2,2026,1.0,1.0208,1.0,Beinn an Tuirc Windfarm Extension
+E_BURBO,2015,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2016,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2017,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2018,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2019,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2020,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2021,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2022,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2023,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2024,,0.9967,,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2025,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_BURBO,2026,1.5,0.9967,1.5,Burbo Offshore Windfarm - A (31/01/07)
+E_CLDRW-1,2015,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2016,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2017,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2018,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2019,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2020,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2021,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2022,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2023,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2024,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2025,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLDRW-1,2026,0.9,1.0024,0.9,Clashindarroch Wind Farm
+E_CLFLW-1,2016,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2017,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2018,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2019,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2020,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2021,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2022,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2023,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2024,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2025,1.0,0.9929,1.0,Clachan Flats
+E_CLFLW-1,2026,1.0,0.9929,1.0,Clachan Flats
+E_CRGTW-1,2016,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2017,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2018,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2019,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2020,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2021,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2022,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2023,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2024,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2025,0.9,0.9753,0.9,Craig Wind Farm 2
+E_CRGTW-1,2026,0.9,0.9753,0.9,Craig Wind Farm 2
+E_DALSW-1,2016,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2017,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2018,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2019,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2020,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2021,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2022,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2023,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2024,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2025,1.0,1.0024,1.0,Dalswinton Windfarm
+E_DALSW-1,2026,1.0,1.0024,1.0,Dalswinton Windfarm
+E_GDSTW-1,2016,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2017,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2018,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2019,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2020,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2021,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2022,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2023,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2024,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2025,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GDSTW-1,2026,1.0,1.0162,1.0,Gordonstown Wind Farm
+E_GLCHW-1,2016,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2017,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2018,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2019,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2020,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2021,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2022,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2023,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2024,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2025,0.9,1.0029,0.9,Glenchamber - GP
+E_GLCHW-1,2026,0.9,1.0029,0.9,Glenchamber - GP
+E_GLOFW-1,2015,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2016,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2017,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2018,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2019,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2020,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2021,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2022,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2023,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2024,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2025,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_GLOFW-1,2026,1.0,1.0414,1.0,"Glens of Foudland Wind Farm - A, C"
+E_HBHDW-1,2016,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2017,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2018,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2019,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2020,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2021,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2022,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2023,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2024,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2025,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HBHDW-1,2026,0.9,1.0003,0.9,Harburnhead Windfarm
+E_HLGLW-1,2016,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2017,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2018,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2019,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2020,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2021,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2022,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2023,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2024,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2025,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLGLW-1,2026,0.9,1.0015,0.9,Hill of Glaschyle
+E_HLTWW-1,2016,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2017,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2018,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2019,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2020,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2021,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2022,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2023,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2024,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2025,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HLTWW-1,2026,1.0,1.0109,1.0,Hill of Towie Wind Farm
+E_HRHLW-1,2016,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2017,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2018,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2019,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2020,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2021,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2022,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2023,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2024,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2025,0.9,1.0088,0.9,Hare Hill Extension
+E_HRHLW-1,2026,0.9,1.0088,0.9,Hare Hill Extension
+E_HYWDW-1,2017,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2018,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2019,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2020,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2021,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2022,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2023,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2024,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2025,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_HYWDW-1,2026,3.5,0.9983,3.5,Hywind Scotland Pilot Park
+E_KINCW-1,2018,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2019,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2020,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2021,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2022,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2023,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2024,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2025,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_KINCW-1,2026,3.5,0.9999,3.5,Kincardine Offshore Windfarm
+E_MINSW-1,2016,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2017,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2018,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2019,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2020,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2021,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2022,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2023,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2024,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2025,1.0,1.0078,1.0,Minsca Windfarm
+E_MINSW-1,2026,1.0,1.0078,1.0,Minsca Windfarm
+E_MOYEW-1,2016,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2017,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2018,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2019,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2020,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2021,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2022,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2023,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2024,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2025,0.9,1.0341,0.9,Moy Wind Farm
+E_MOYEW-1,2026,0.9,1.0341,0.9,Moy Wind Farm
+E_TLYMW-1,2018,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2019,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2020,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2021,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2022,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2023,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2024,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2025,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TLYMW-1,2026,0.9,1.0083,0.9,Tullymurdoch Windfarm
+E_TULWW-1,2016,0.9439,1.028,0.9439,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2016,0.9439,1.028,0.9439,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2017,0.9432,1.028,0.9432,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2017,0.9432,1.028,0.9432,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2018,0.9434,1.028,0.9434,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2018,0.9434,1.028,0.9434,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2019,0.9429,1.028,0.9429,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2019,0.9429,1.028,0.9429,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2020,0.9421,1.028,0.9421,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2020,0.9421,1.028,0.9421,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2021,0.9417,1.028,0.9417,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2021,0.9417,1.028,0.9417,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2022,0.9439,1.028,0.9439,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2022,0.9439,1.028,0.9439,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2023,0.9437,1.028,0.9437,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2023,0.9437,1.028,0.9437,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2024,0.9454,1.028,0.9454,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2024,0.9454,1.028,0.9454,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2025,0.9427,1.028,0.9427,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2025,0.9427,1.028,0.9427,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-1,2026,0.9397,1.028,0.9397,Tullo Extension;Tullo Wind Farm Limited
+E_TULWW-2,2026,0.9397,1.028,0.9397,Tullo Extension;Tullo Wind Farm Limited
+T_ABRBO-1,2018,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2019,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2020,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2021,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2022,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2023,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2024,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2025,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ABRBO-1,2026,2.5,1.0016,2.5,Aberdeen Offshore Windfarm - Demonstration
+T_ACHRW-1,2016,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2017,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2018,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2019,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2020,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2021,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2022,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2023,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2024,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2025,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_ACHRW-1,2026,0.9,1.0081,0.9,A'Chruach Wind Farm Limited
+T_AFTOW-1,2017,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2018,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2019,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2020,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2021,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2022,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2023,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2024,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2025,0.9,1.0038,0.9,AFTON WIND FARM
+T_AFTOW-1,2026,0.9,1.0038,0.9,AFTON WIND FARM
+T_AKGLW-2,2017,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2017,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2018,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2018,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2019,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2019,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2020,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2020,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2021,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2021,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2022,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2022,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2023,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2023,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2024,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2024,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2025,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2025,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-2,2026,0.9,0.6378,0.574,Aikengall II Windfarm
+T_AKGLW-3,2026,0.9,0.6378,0.574,Aikengall II Windfarm
+T_ANSUW-1,2016,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2017,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2018,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2019,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2020,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2021,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2022,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2023,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2024,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2025,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ANSUW-1,2026,1.0,1.0006,1.0,An Suidhe Wind Farm
+T_ARCHW-1,2016,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2017,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2018,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2019,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2020,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2021,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2022,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2023,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2024,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2025,1.0,1.0016,1.0,Arecleoch
+T_ARCHW-1,2026,1.0,1.0016,1.0,Arecleoch
+T_BEINW-1,2016,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2017,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2018,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2019,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2020,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2021,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2022,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2023,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2024,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2025,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BEINW-1,2026,0.9,1.0016,0.9,Beinneun Wind Farm
+T_BHLAW-1,2016,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2017,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2018,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2019,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2020,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2021,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2022,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2023,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2024,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2025,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BHLAW-1,2026,0.9,1.0007,0.9,Bhlaraidh Wind Farm
+T_BLKWW-1,2017,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2018,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2019,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2020,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2021,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2022,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2023,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2024,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2025,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLKWW-1,2026,0.9,1.002,0.9,Blackcraig Wind Farm
+T_BLLA-1,2016,0.9698,1.002,0.9698,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2016,0.9698,1.002,0.9698,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2017,0.9548,1.002,0.9548,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2017,0.9548,1.002,0.9548,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2018,0.9605,1.002,0.9605,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2018,0.9605,1.002,0.9605,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2019,0.9605,1.002,0.9605,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2019,0.9605,1.002,0.9605,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2020,0.9491,1.002,0.9491,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2020,0.9491,1.002,0.9491,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2021,0.9687,1.002,0.9687,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2021,0.9687,1.002,0.9687,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2022,0.961,1.002,0.961,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2022,0.961,1.002,0.961,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2023,0.9649,1.002,0.9649,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2023,0.9649,1.002,0.9649,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2024,0.9654,1.002,0.9654,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2024,0.9654,1.002,0.9654,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2025,0.9625,1.002,0.9625,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2025,0.9625,1.002,0.9625,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-1,2026,0.9615,1.002,0.9615,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BLLA-2,2026,0.9615,1.002,0.9615,"BLACK LAW EXTENSION;Black Law Windfarm - A,C"
+T_BOWLW-1,2016,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2017,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2018,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2019,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2020,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2021,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2022,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2023,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2024,,0.9837,,Barrow Offshore Windfarm - A
+T_BOWLW-1,2025,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_BOWLW-1,2026,1.0,0.9837,1.0,Barrow Offshore Windfarm - A
+T_CGTHW-1,2016,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2017,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2018,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2019,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2020,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2021,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2022,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2023,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2024,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2025,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CGTHW-1,2026,0.9,1.0041,0.9,Corriegarth Wind Energy Centre
+T_CLDCW-1,2016,0.9853,1.0014,0.9853,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2016,0.9853,1.0014,0.9853,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2016,0.9853,1.0014,0.9853,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2017,0.967,1.0014,0.967,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2017,0.967,1.0014,0.967,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2017,0.967,1.0014,0.967,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2018,0.9666,1.0014,0.9666,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2018,0.9666,1.0014,0.9666,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2018,0.9666,1.0014,0.9666,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2019,0.9635,1.0014,0.9635,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2019,0.9635,1.0014,0.9635,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2019,0.9635,1.0014,0.9635,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2020,0.9668,1.0014,0.9668,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2020,0.9668,1.0014,0.9668,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2020,0.9668,1.0014,0.9668,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2021,0.9665,1.0014,0.9665,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2021,0.9665,1.0014,0.9665,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2021,0.9665,1.0014,0.9665,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2022,0.9663,1.0014,0.9663,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2022,0.9663,1.0014,0.9663,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2022,0.9663,1.0014,0.9663,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2023,0.9667,1.0014,0.9667,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2023,0.9667,1.0014,0.9667,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2023,0.9667,1.0014,0.9667,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2024,0.9663,1.0014,0.9663,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2024,0.9663,1.0014,0.9663,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2024,0.9663,1.0014,0.9663,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2025,0.9662,1.0014,0.9662,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2025,0.9662,1.0014,0.9662,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2025,0.9662,1.0014,0.9662,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDCW-1,2026,0.9668,1.0014,0.9668,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDNW-1,2026,0.9668,1.0014,0.9668,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CLDSW-1,2026,0.9668,1.0014,0.9668,Clyde Windfarm (Central);Clyde Windfarm (North);Clyde Windfarm (South)
+T_CRGHW-1,2016,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2017,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2018,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2019,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2020,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2021,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2022,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2023,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2024,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2025,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRGHW-1,2026,1.0,1.0001,1.0,The Carraig Gheal Wind Farm
+T_CRMLW-1,2016,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2017,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2018,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2019,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2020,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2021,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2022,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2023,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2024,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2025,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRMLW-1,2026,0.9,0.9945,0.9,Corriemoillie Windfarm
+T_CRYRW-2,2016,0.9949,0.9739,0.9949,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2016,0.9949,0.9739,0.9949,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2016,0.9949,0.9739,0.9949,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2017,0.9888,0.9739,0.9888,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2017,0.9888,0.9739,0.9888,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2017,0.9888,0.9739,0.9888,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2018,0.9888,0.9739,0.9888,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2018,0.9888,0.9739,0.9888,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2018,0.9888,0.9739,0.9888,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2019,0.9893,0.9739,0.9893,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2019,0.9893,0.9739,0.9893,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2019,0.9893,0.9739,0.9893,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2020,0.9885,0.9739,0.9885,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2020,0.9885,0.9739,0.9885,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2020,0.9885,0.9739,0.9885,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2021,0.9896,0.9739,0.9896,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2021,0.9896,0.9739,0.9896,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2021,0.9896,0.9739,0.9896,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2022,0.9899,0.9739,0.9899,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2022,0.9899,0.9739,0.9899,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2022,0.9899,0.9739,0.9899,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2023,0.9879,0.9739,0.9879,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2023,0.9879,0.9739,0.9879,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2023,0.9879,0.9739,0.9879,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2024,0.9889,0.9739,0.9889,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2024,0.9889,0.9739,0.9889,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2024,0.9889,0.9739,0.9889,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2025,0.989,0.9739,0.989,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2025,0.989,0.9739,0.989,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2025,0.989,0.9739,0.989,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-2,2026,0.9847,0.9739,0.9847,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-3,2026,0.9847,0.9739,0.9847,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_CRYRW-4,2026,0.9847,0.9739,0.9847,Crystal Rig II Wind Farm;Crystal Rig III Windfarm
+T_DNLWW-1,2016,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2017,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2018,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2019,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2020,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2021,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2022,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2023,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2024,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2025,1.0,1.0018,1.0,Dun Law Extension
+T_DNLWW-1,2026,1.0,1.0018,1.0,Dun Law Extension
+T_DRSLW-1,2016,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2017,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2018,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2019,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2020,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2021,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2022,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2023,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2024,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2025,0.9,0.9995,0.9,Dersalloch
+T_DRSLW-1,2026,0.9,0.9995,0.9,Dersalloch
+T_DUNGW-1,2016,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2017,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2018,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2019,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2020,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2021,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2022,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2023,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2024,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2025,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_DUNGW-1,2026,0.9,1.002,0.9,Dunmaglass Wind Farm
+T_EDINW-1,2016,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2017,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2018,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2019,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2020,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2021,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2022,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2023,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2024,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2025,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EDINW-1,2026,1.0,1.0098,1.0,Edinbane Wind Farm
+T_EWHLW-1,2016,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2017,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2018,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2019,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2020,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2021,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2022,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2023,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2024,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2025,0.9,1.0015,0.9,Ewe Hill II
+T_EWHLW-1,2026,0.9,1.0015,0.9,Ewe Hill II
+T_FALGW-1,2015,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2016,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2017,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2018,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2019,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2020,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2021,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2022,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2023,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2024,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2025,1.0,0.9969,1.0,Fallago Rig
+T_FALGW-1,2026,1.0,0.9969,1.0,Fallago Rig
+T_FARR-1,2016,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2016,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2017,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2017,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2018,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2018,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2019,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2019,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2020,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2020,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2021,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2021,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2022,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2022,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2023,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2023,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2024,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2024,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2025,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2025,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-1,2026,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FARR-2,2026,1.0,1.0015,1.0,Farr Wind farm ltd - A
+T_FSDLW-1,2016,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2017,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2018,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2019,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2020,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2021,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2022,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2023,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2024,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2025,0.9,1.0004,0.9,Freasdail Wind Farm
+T_FSDLW-1,2026,0.9,1.0004,0.9,Freasdail Wind Farm
+T_GANW-11,2017,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2017,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2017,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2017,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2018,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2018,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2018,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2018,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2019,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2019,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2019,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2019,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2020,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2020,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2020,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2020,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2021,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2021,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2021,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2021,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2022,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2022,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2022,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2022,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2023,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2023,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2023,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2023,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2024,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2024,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2024,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2024,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2025,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2025,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2025,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2025,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-11,2026,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-13,2026,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-22,2026,1.8,1.0013,1.8,Galloper Wind Farm
+T_GANW-24,2026,1.8,1.0013,1.8,Galloper Wind Farm
+T_GLWSW-1,2016,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2017,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2018,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2019,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2020,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2021,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2022,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2023,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2024,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2025,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GLWSW-1,2026,0.9,1.0023,0.9,Galawhistle Windfarm Limited
+T_GNAPW-1,2016,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2017,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2018,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2019,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2020,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2021,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2022,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2023,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2024,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2025,0.9,1.002,0.9,Glen App
+T_GNAPW-1,2026,0.9,1.002,0.9,Glen App
+T_GNFSW-1,2016,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2017,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2018,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2019,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2020,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2021,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2022,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2023,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2024,,0.998,,Gunfleet Sands I
+T_GNFSW-1,2025,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-1,2026,1.5,0.998,1.5,Gunfleet Sands I
+T_GNFSW-2,2016,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2017,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2018,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2019,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2020,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2021,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2022,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2023,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2024,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2025,1.5,1.0016,1.5,Gunfleet Sands II
+T_GNFSW-2,2026,1.5,1.0016,1.5,Gunfleet Sands II
+T_GORDW-1,2016,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2017,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2018,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2019,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2020,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2021,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2022,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2023,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2024,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2025,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GORDW-1,2026,1.0,0.9999,1.0,Gordonbush Wind Farm
+T_GRGBW-1,2016,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2016,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2016,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2017,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2017,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2017,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2018,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2018,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2018,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2019,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2019,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2019,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2020,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2020,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2020,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2021,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2021,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2021,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2022,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2022,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2022,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2023,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2023,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2023,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2024,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2024,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2024,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2025,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2025,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2025,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-1,2026,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-2,2026,2.0,1.0004,2.0,Greater Gabbard
+T_GRGBW-3,2026,2.0,1.0004,2.0,Greater Gabbard
+T_GRIFW-1,2016,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2016,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2017,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2017,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2018,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2018,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2019,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2019,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2020,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2020,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2021,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2021,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2022,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2022,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2023,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2023,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2024,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2024,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2025,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2025,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-1,2026,1.0,0.9993,1.0,Griffin Wind Farm
+T_GRIFW-2,2026,1.0,0.9993,1.0,Griffin Wind Farm
+T_GYMR-15,2015,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2015,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2015,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2015,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2016,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2016,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2016,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2016,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2017,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2017,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2017,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2017,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2018,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2018,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2018,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2018,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2019,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2019,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2019,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2019,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2020,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2020,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2020,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2020,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2021,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2021,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2021,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2021,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2022,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2022,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2022,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2022,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2023,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2023,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2023,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2023,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2024,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2024,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2024,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2024,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2025,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2025,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2025,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2025,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-15,2026,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-17,2026,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-26,2026,2.0,1.0025,2.0,Gwynt y Mor
+T_GYMR-28,2026,2.0,1.0025,2.0,Gwynt y Mor
+T_HADHW-1,2016,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2017,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2018,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2019,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2020,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2021,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2022,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2023,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2024,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HADHW-1,2025,1.0,1.0007,1.0,"Hadyard Hill Windfarm - A,C"
+T_HMGTO-1,2016,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2016,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2017,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2017,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2018,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2018,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2019,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2019,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2020,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2020,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2021,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2021,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2022,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2022,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2023,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2023,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2024,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2024,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2025,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2025,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-1,2026,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HMGTO-2,2026,2.0,1.0012,2.0,Humber Gateway Offshore Wind Farm
+T_HRSTW-1,2016,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2017,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2018,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2019,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2020,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2021,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2022,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2023,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2024,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2025,1.0,0.9945,1.0,Harestanes Windfarm
+T_HRSTW-1,2026,1.0,0.9945,1.0,Harestanes Windfarm
+T_KILBW-1,2016,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2017,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2018,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2019,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2020,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2021,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2022,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2023,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2024,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2025,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KILBW-1,2026,1.0,0.9997,1.0,Kilbraur Wind Farm
+T_KLGLW-1,2016,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2016,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2017,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2017,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2018,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2018,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2019,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2019,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2020,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2020,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2021,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2021,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2022,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2022,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2023,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2023,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2024,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2024,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2025,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2025,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-1,2026,0.9,0.9939,0.9,Kilgallioch
+T_KLGLW-2,2026,0.9,0.9939,0.9,Kilgallioch
+T_KTHLW-1,2017,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2018,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2019,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2020,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2021,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2022,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2023,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2024,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2025,0.9,1.001,0.9,Keith Hill
+T_KTHLW-1,2026,0.9,1.001,0.9,Keith Hill
+T_LARYW-1,2015,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2015,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2015,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2015,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2016,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2016,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2016,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2016,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2017,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2017,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2017,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2017,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2018,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2018,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2018,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2018,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2019,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2019,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2019,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2019,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2020,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2020,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2020,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2020,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2021,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2021,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2021,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2021,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2022,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2022,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2022,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2022,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2023,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2023,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2023,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2023,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2024,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2024,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2024,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2024,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2025,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2025,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2025,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2025,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-1,2026,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-2,2026,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-3,2026,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LARYW-4,2026,2.0,1.0016,2.0,London Array Offshore Windfarm
+T_LCLTW-1,2015,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2016,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2017,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2018,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2019,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2020,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2021,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2022,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2023,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2024,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2025,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LCLTW-1,2026,0.9,1.0014,0.9,Lochluichart Windfarm
+T_LNCSW-1,2015,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2015,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2016,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2016,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2017,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2017,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2018,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2018,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2019,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2019,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2020,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2020,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2021,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2021,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2022,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2022,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2023,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2023,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2024,,0.9959,,Lincs Wind Farm
+T_LNCSW-2,2024,,0.9959,,Lincs Wind Farm
+T_LNCSW-1,2025,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2025,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-1,2026,2.0,0.9959,2.0,Lincs Wind Farm
+T_LNCSW-2,2026,2.0,0.9959,2.0,Lincs Wind Farm
+T_MILWW-1,2016,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2017,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2018,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2019,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2020,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2021,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2022,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2023,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2024,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2025,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MILWW-1,2026,1.0,0.9994,1.0,Millennium Wind Farm - A
+T_MKHLW-1,2016,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2017,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2018,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2019,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2020,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2021,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2022,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2023,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2024,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2025,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MKHLW-1,2026,1.0,1.0006,1.0,Mark Hill Windfarm
+T_MYGPW-1,2016,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2017,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2018,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2019,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2020,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2021,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2022,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2023,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2024,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2025,0.9,1.0006,0.9,Minnygap Wind Farm
+T_MYGPW-1,2026,0.9,1.0006,0.9,Minnygap Wind Farm
+T_OMNDW-1,2015,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2016,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2017,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2018,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2019,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2020,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2021,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2022,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2023,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2024,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2025,2.0,0.9996,2.0,Ormonde Wind Farm
+T_OMNDW-1,2026,2.0,0.9996,2.0,Ormonde Wind Farm
+T_PNYCW-1,2016,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2017,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2018,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2019,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2020,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2021,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2022,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2023,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2024,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2025,0.9,1.0018,0.9,PyC Wind Farm
+T_PNYCW-1,2026,0.9,1.0018,0.9,PyC Wind Farm
+T_RCBKO-1,2017,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2017,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2018,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2018,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2019,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2019,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2020,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2020,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2021,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2021,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2022,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2022,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2023,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2023,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2024,,0.9959,,Race Bank
+T_RCBKO-2,2024,,0.9959,,Race Bank
+T_RCBKO-1,2025,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2025,1.8,0.9959,1.8,Race Bank
+T_RCBKO-1,2026,1.8,0.9959,1.8,Race Bank
+T_RCBKO-2,2026,1.8,0.9959,1.8,Race Bank
+T_RMPNO-1,2017,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2017,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2018,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2018,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2019,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2019,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2020,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2020,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2021,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2021,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2022,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2022,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2023,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2023,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2024,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2024,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2025,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2025,1.8,1.0014,1.8,Rampion
+T_RMPNO-1,2026,1.8,1.0014,1.8,Rampion
+T_RMPNO-2,2026,1.8,1.0014,1.8,Rampion
+T_RREW-1,2016,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2017,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2018,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2019,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2020,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2021,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2022,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2023,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2024,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2025,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RREW-1,2026,2.0,0.9995,2.0,Robin Rigg Offshore Wind Farm (East)
+T_RRWW-1,2016,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2017,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2018,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2019,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2020,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2021,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2022,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2023,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2024,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2025,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_RRWW-1,2026,1.5,1.0,1.5,Robin Rigg Offshore Wind Farm (West)
+T_SANQW-1,2017,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2018,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2019,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2020,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2021,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2022,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2023,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2024,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2025,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SANQW-1,2026,0.9,0.9996,0.9,Sanquhar Windfarm
+T_SHRSW-1,2015,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2015,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2016,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2016,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2017,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2017,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2018,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2018,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2019,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2019,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2020,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2020,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2021,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2021,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2022,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2022,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2023,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2023,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2024,,0.9981,,Sheringham Shoal
+T_SHRSW-2,2024,,0.9981,,Sheringham Shoal
+T_SHRSW-1,2025,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2025,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-1,2026,2.0,0.9981,2.0,Sheringham Shoal
+T_SHRSW-2,2026,2.0,0.9981,2.0,Sheringham Shoal
+T_STLGW-1,2017,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2017,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2017,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2018,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2018,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2018,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2019,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2019,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2019,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2020,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2020,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2020,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2021,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2021,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2021,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2022,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2022,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2022,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2023,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2023,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2023,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2024,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2024,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2024,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2025,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2025,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2025,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-1,2026,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-2,2026,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STLGW-3,2026,0.9,1.0019,0.9,Stronelairg Wind Farm
+T_STRNW-1,2016,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2017,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2018,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2019,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2020,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2021,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2022,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2023,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2024,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2025,0.9,1.0008,0.9,Strathy North
+T_STRNW-1,2026,0.9,1.0008,0.9,Strathy North
+T_TDBNW-1,2016,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2017,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2018,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2019,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2020,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2021,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2022,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2023,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2024,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2025,1.0,1.0018,1.0,Toddleburn Windfarm
+T_TDBNW-1,2026,1.0,1.0018,1.0,Toddleburn Windfarm
+T_THNTO-1,2015,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2015,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2016,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2016,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2017,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2017,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2018,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2018,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2019,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2019,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2020,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2020,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2021,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2021,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2022,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2022,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2023,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2023,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2024,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2024,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2025,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2025,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-1,2026,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_THNTO-2,2026,2.0,1.0029,2.0,Thanet Offshore Wind Farm
+T_WDNSO-1,2015,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2015,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2016,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2016,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2017,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2017,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2018,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2018,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2019,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2019,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2020,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2020,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2021,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2021,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2022,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2022,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2023,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2023,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2024,,0.9977,,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2024,,0.9977,,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2025,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2025,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-1,2026,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WDNSO-2,2026,2.0,0.9977,2.0,West of Duddon Sands Offshore Wind Farm
+T_WHIHW-1,2017,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2018,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2019,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2020,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2021,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2022,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2023,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2024,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2025,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHIHW-1,2026,0.9,1.0077,0.9,Whiteside Hill Wind Farm
+T_WHILW-1,2016,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2016,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2017,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2017,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2018,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2018,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2019,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2019,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2020,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2020,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2021,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2021,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2022,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2022,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2023,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2023,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2024,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2024,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2025,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2025,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-1,2026,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WHILW-2,2026,1.0,0.9994,1.0,Whitelee Windfarm;Whitelee Windfarm Extension
+T_WISTW-2,2017,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2018,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2019,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2020,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2021,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2022,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2023,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2024,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2025,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WISTW-2,2026,0.9,0.9968,0.9,Windy Standard II (Brockloch Rig)
+T_WLNYO-2,2015,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2016,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2017,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2018,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2019,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2020,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2021,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2022,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2023,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2024,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2025,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYO-2,2026,2.0,1.0016,2.0,Walney Offshore Wind Phase II
+T_WLNYW-1,2015,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2016,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2017,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2018,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2019,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2020,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2021,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2022,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2023,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2024,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2025,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WLNYW-1,2026,2.0,1.001,2.0,Walney Offshore Wind Phase I
+T_WTMSO-1,2015,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2016,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2017,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2018,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2019,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2020,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2021,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2022,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2023,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2024,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2025,2.0,1.001,2.0,Westermost Rough
+T_WTMSO-1,2026,2.0,1.001,2.0,Westermost Rough
